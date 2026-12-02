@@ -682,7 +682,8 @@ I've used the spreadsheet "SPL and Rail voltage calculator.xls" to estimate what
 </tbody>
 </table>
 <p>I'll look at what happens with the 35 V AC. My mains supply ranges from 230V AC to 240V AC. </p>
-<p>Using a transformer designed for a 230V primary and 35VAC secondaries (Vac) then for different mains voltages: AC voltage Vacr = Vac * Vmains/230 and rail voltage Vdc = Vacr * sqrt(2) </p>
+<p>I gather it is better in terms of hum etc to cater for the upper end of voltage range.</p>
+<p>Using a transformer designed for a 240V primary and 36VAC secondaries (Vac) then for different mains voltages: AC voltage Vacr = Vac * Vmains/230 and rail voltage Vdc = Vacr * sqrt(2) </p>
 <table>
 <thead>
 <tr>
@@ -694,22 +695,22 @@ I've used the spreadsheet "SPL and Rail voltage calculator.xls" to estimate what
 <tbody>
 <tr>
 <td>230</td>
-<td>35.00</td>
-<td>49.5</td>
+<td>34.50</td>
+<td>48.8</td>
 </tr>
 <tr>
 <td>235</td>
-<td>35.76</td>
-<td>50.6</td>
+<td>35.25</td>
+<td>49.9</td>
 </tr>
 <tr>
 <td>240</td>
-<td>36.52</td>
-<td>51.6</td>
+<td>36.00</td>
+<td>50.9</td>
 </tr>
 </tbody>
 </table>
-<p>So buying a 230 VAC transformer with 35VAC secondaries will mean I'm averaging a 50.6VDC rail.  </p>
+<p>So buying a 240 VAC transformer with 36VAC secondaries will mean I'm averaging a 50VDC rail.  </p>
 <p>The table suggests a total of 600 VA transformer is sufficient. Larger transformers run cooler, so I'll err towards the larger end. I note that a Toroidy 800VA is the same size as the 600VA, and if I use 2 transformers instead, the 400VA is the same size as the 300VA. </p>
 <p>So I pick 800 VA total with 35 V AC secondaries.</p>
 <h2 id="5-mitigation-for-systemic-overheating-wolverine">5. Mitigation for systemic overheating - Wolverine</h2>
