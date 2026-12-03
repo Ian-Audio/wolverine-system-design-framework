@@ -9,7 +9,7 @@ This is more a snapshot, rather than locked in stone -  it has been changing as 
 - EF3-3 with 50V DC rails. 
 - 10kΩ input configuration.  
 - Dual mono, single chassis 2 transformer build.
-- 2 x 400 VA transformers, each with 2 x 35V AC secondaries
+- 2 x 400 VA transformers, each with 2 x 36V AC secondaries. (Ordered as 240V primary. With my mains averaging 235V, I'll get avg 35V AC on the secondaries, which gives avg 50VDC rail)
 - Chassis Modushop Dissipante 5U, 400mm depth, DIY audio Deluxe version (5U height allows stacking of transformers)
 - 2 x Speaker protection boards (wolverine option monitoring short circuits and managing the 65°C thermal warning loop). go for Mosfet version of parts.
 - 2 x 230VAC to 12V dc power regulator module Traco TMPW 5-112-T - to drive speaker protection boards

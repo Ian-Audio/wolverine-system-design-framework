@@ -57,21 +57,23 @@ The build guide gives this advice for 2 channels at 4 ohms  (rearranged and cull
 |   57   |     700    |   150      |  40  |
 |   57   |     800    |   160      |  40  |
 
-I'll look at what happens with the 35 V AC. My mains supply ranges from 230V AC to 240V AC. 
+My mains supply ranges from 230V AC to 240V AC.  I gather it is better in terms of hum etc to cater for the upper end of voltage range.
 
-Using a transformer designed for a 230V primary and 35VAC secondaries (Vac) then for different mains voltages: AC voltage Vacr = Vac * Vmains/230 and rail voltage Vdc = Vacr * sqrt(2) 
+Using a transformer designed for a 240V primary and 36VAC secondaries (Vac) then for different mains voltages: AC voltage Vacr = Vac * Vmains/230 and rail voltage Vdc = Vacr * sqrt(2) 
 
 | V mains | V acr  | V dc   |
 |--------|---------|--------|
-|   230  |  35.00  |  49.5  |
-|   235  |  35.76  |  50.6  |
-|   240  |  36.52  |  51.6  |
+|   230  |  34.50  |  48.8  |
+|   235  |  35.25  |  49.9  |
+|   240  |  36.00  |  50.9 |
 
-So buying a 230 VAC transformer with 35VAC secondaries will mean I'm averaging a 50.6VDC rail.  
+So buying a 240 VAC transformer with 36VAC secondaries, with my local mains supply, should mean I'm averaging a 50VDC rail.  
 
-The table suggests a total of 600 VA transformer is sufficient. Larger transformers run cooler, so I'll err towards the larger end. I note that a Toroidy 800VA is the same size as the 600VA, and if I use 2 transformers instead, the 400VA is the same size as the 300VA. 
+The table suggests a total of 600 VA transformer capacity is sufficient. Larger transformers run cooler, so I'll err towards the larger end. 
 
-So I pick 800 VA total with 35 V AC secondaries.
+I note that a Toroidy 400VA is the same size as the 300VA. 
+
+So I pick 2 x 400 VA total with 36 V AC secondaries.
 
 ## 5. Mitigation for systemic overheating - Wolverine
 
