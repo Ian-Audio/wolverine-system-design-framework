@@ -8,9 +8,9 @@ For the front panel, I'd picked my Potentiometer, input selector and on-off butt
 
 I downloaded the information for each, to figure out what holes they needed.  
 
-I started off trying to learn a 3D CAD program, the free version of Autodesk fusion.  However I found it slow to learn, and some of the logging on aspects were really annoying. 
+I started off trying to learn the free version of Autodesk fusion a 3D CAD program.  However I found it slow to learn, and some of the logging on aspects were really annoying. 
 
-Modushop wanted Dxf files just conventional 2D drawings, so I switched to QCAD, a free 2D program. I found that very fast to learn.
+Modushop only sought conventional 2D drawings, so I switched to QCAD, a free 2D program. I found that very fast to learn.
 
 Here is what I generated: 
 
