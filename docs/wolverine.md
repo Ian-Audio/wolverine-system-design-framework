@@ -2,9 +2,7 @@
 
 This is more a snapshot, rather than locked in stone -  it has been changing as I learn things.
 
-![Wolverine dual transformer layout](images/wolverine-planview.jpg)
-
-![Wolverine transformer fit vertically](images/wolverine-sideview.jpg)
+![Wolverine layout](images/wolverine3.jpg)
 
 - EF3-3 with 50V DC rails. 
 - 10kΩ input configuration.  
@@ -19,4 +17,4 @@ This is more a snapshot, rather than locked in stone -  it has been changing as 
 - Caps mounting - 4 x screw caps, each about 20000 uF
 - thermal Safety Switches: One TO-220 style bimetallic switch per heatsink (e.g 65°C NC Sensata / Airpax 67L065 for the Wolverine board).
 - Soft start: Hypex 
-- Push Button On off, latching, illuminated red ring, e.g  EAO 82-5151.2113 (12V LED) 
+- Push Button On off, latching, illuminated red ring, e.g  EAO 82-5151.2113 (12V LED)
