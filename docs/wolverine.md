@@ -14,7 +14,7 @@ This is more a snapshot, rather than locked in stone -  it has been changing as 
 - 2 x Ground lift boards (wolverine option)
 - 2 x T-Ground boards (wolverine option)
 - 2 x Dual bridge rectifier boards (wolverine option)
-- Caps mounting - 4 x screw caps, each about 20000 uF
+- 4 x Kemet screw caps, each 22000 uF, 100V rated.
 - thermal Safety Switches: One TO-220 style bimetallic switch per heatsink (e.g 65°C NC Sensata / Airpax 67L065 for the Wolverine board).
 - Soft start: Hypex 
 - Push Button On off, latching, illuminated red ring, e.g  EAO 82-5151.2113 (12V LED)
