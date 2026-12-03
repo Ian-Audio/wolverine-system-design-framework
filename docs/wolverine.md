@@ -18,3 +18,8 @@ This is more a snapshot, rather than locked in stone -  it has been changing as 
 - thermal Safety Switches: One TO-220 style bimetallic switch per heatsink (e.g 65°C NC Sensata / Airpax 67L065 for the Wolverine board).
 - Soft start: Hypex 
 - Push Button On off, latching, illuminated red ring, e.g  EAO 82-5151.2113 (12V LED)
+
+The concept has moved from having all of the ancillary boards on the base of the chassis, to most of them being on the back of the front panel.
+This keeps the noisy boards like the rectifiers distant from the sensitive output stages of the EF3.
+But I expect it will be somewhat more awkward to mount.  
+I'll have to make sure I retain sufficient access for servicing.

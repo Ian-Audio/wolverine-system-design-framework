@@ -9,7 +9,7 @@ So the power and LED methodology can be simple and old school.
 - On-off push button (illuminated red ring) latching on front panel.  
 - Not too bright, I'm sitting opposite
 - Remains depressed when on, so tactile.
-- Main use as a visual prompt/reminder to turn it off sound system not in use.
+- Main use as a visual reminder to turn it off when not in use.
 - No fault detection in preamp
 - IEC connector in rear, incorporating suitably rated fuse. 
 - No switch at rear.

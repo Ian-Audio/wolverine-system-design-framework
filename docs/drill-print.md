@@ -32,4 +32,4 @@ I submitted the files to Modushop, and they said they were OK for them to use.  
 
 When I came to order the push buttons, I found they were on 15 week back order - I'd not spotted that when researching what to use. 
 
-I'd already sent to order to Modushop, which was tailored to those buttons, so I'll just wait for them.  
+I'd already sent the drill and print order to Modushop, which was tailored to those buttons, so I'll just wait for them.  
